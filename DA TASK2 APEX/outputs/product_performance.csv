@@ -1,0 +1,10 @@
+item,total_spent,transaction_id,quantity,price_per_unit
+Salad,16815.0,1148,3363,5.0
+Sandwich,13224.0,1131,3306,4.0
+Smoothie,13060.0,1096,3265,4.0
+Juice,10260.0,1171,3420,3.0
+Cake,10125.0,1139,3375,3.0
+Unknown,8268.33,969,2803,2.93
+Coffee,6858.0,1165,3429,2.0
+Tea,4813.5,1089,3209,1.5
+Cookie,3143.0,1092,3143,1.0
